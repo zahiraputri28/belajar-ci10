@@ -24,6 +24,10 @@ if (session()->getFlashData('failed')) {
     Tambah Data
 </button>
 
+<a class="btn btn-success" target="_blank" href="<?= base_url()?>produk/download">
+    Download Data
+</a>
+
 <table class="table datatable">
     <thead>
         <tr>
@@ -60,6 +64,6 @@ if (session()->getFlashData('failed')) {
     </tbody>
 </table>
 
-<?= $this->endSection() ?>
 <?= $this->include('produk/modal_add') ?> 
 <?= $this->include('produk/modal_edit') ?>
+<?= $this->endSection() ?>
